@@ -1,0 +1,8 @@
+Which of the following would give a syntax error?
+
+A.x, y, z = 10, 20, 30
+B. x, y, z = 10, ‘Hello’, True
+C. x = 10, y =’Hello’, z = True
+D. None of the above
+
+D. None of the above

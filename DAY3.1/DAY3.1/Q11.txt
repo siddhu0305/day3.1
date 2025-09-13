@@ -1,0 +1,10 @@
+Which of the following statements assigns the value 100 to the variable x 
+in Python?
+
+A. x := 100
+B. let x = 100
+C. x << 100
+D. x = 100
+E. x ← 100
+
+D.x =100
